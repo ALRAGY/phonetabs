@@ -128,26 +128,31 @@ def is_red(colour):
     return colour is not None and colour[0] > 200 and colour[1] < 70 and colour[2] < 70
 
 
+def paint(window):
+    width, height = window.get_width(), window.get_height()
+    snapshot = Gtk.Snapshot()
+    Gtk.WidgetPaintable.new(window).snapshot(snapshot, width, height)
+    return snapshot.to_node(), Graphene.Rect().init(0, 0, width, height)
+
+
+def save(window, name):
+    os.makedirs(SHOTS, exist_ok=True)
+    node, area = paint(window)
+    if node:
+        window.get_native().get_renderer().render_texture(node, area).save_to_png(os.path.join(SHOTS, name + ".png"))
+
+
 def shot(window, name):
+    """Steps of the scenario. The program runs on in between: a loop of its own in
+    here has stood still on macOS."""
     if not SHOTS:
         return
-    os.makedirs(SHOTS, exist_ok=True)
     if hasattr(window.toasts, "dismiss_all"):
         window.toasts.dismiss_all()
-        end = time.monotonic() + .6
-        while time.monotonic() < end:
-            GLib.MainContext.default().iteration(False)
-    width, height = window.get_width(), window.get_height()
+        yield from pause(.6)
     # What has just been shown is not laid out yet, and then there is nothing to paint.
-    end = time.monotonic() + 5
-    node = None
-    while node is None and time.monotonic() < end:
-        GLib.MainContext.default().iteration(False)
-        snapshot = Gtk.Snapshot()
-        Gtk.WidgetPaintable.new(window).snapshot(snapshot, width, height)
-        node = snapshot.to_node()
-    window.get_native().get_renderer().render_texture(
-        node, Graphene.Rect().init(0, 0, width, height)).save_to_png(os.path.join(SHOTS, name + ".png"))
+    yield None, lambda: paint(window)[0] is not None
+    save(window, name)
 
 
 def scenario(app):
@@ -175,7 +180,7 @@ def scenario(app):
     yield "the icons", lambda: all(os.path.exists(a.icon_path) for a in app.apps)
     yield "the name of the phone", lambda: app.device_name == "Demo phone" and app.controls and app._events
     yield from pause(.7)
-    shot(window(), "library")
+    yield from shot(window(), "library")
 
     library = window().library
     library.search.set_text("mus")
@@ -225,7 +230,7 @@ def scenario(app):
     display = page._session.display_id
     put("windows.txt", f"  Window #1 Window{{1 u0 org.example/.Person}}:\n    mDisplayId={display}\n      fl=81812100\n    isVisible=true\n")
     yield "a word about a screen that the app hides", page._hidden.get_visible
-    shot(window(), "hidden")
+    yield from shot(window(), "hidden")
     page._hidden.get_last_child().emit("clicked")
     put("windows.txt", "")
     yield "nothing more once it is left", lambda: not page._hidden.get_visible()
@@ -274,12 +279,12 @@ def scenario(app):
     page = window()._page()
     yield "another app", lambda: page._session and page._session.frames and not page._cover.get_visible()
     yield from pause(.7)
-    shot(window(), "app")
+    yield from shot(window(), "app")
     window().toggle_panel()
     yield "the quick settings", lambda: app.controls.state.get("wifi") is True and "torch" in app.controls.state
     check(not window()._bell._count.get_visible(), "the bell is quiet once the panel was seen")
     yield from pause(.7)
-    shot(window(), "panel")
+    yield from shot(window(), "panel")
     app.controls.set("wifi", False)
     app.controls.set("torch", True)
     yield "a setting changed on the phone", lambda: asked("cmd wifi set-wifi-enabled disabled") and asked("control torch on")
@@ -304,7 +309,7 @@ def scenario(app):
     yield "the dialog of the phones", lambda: window().get_visible_dialog() and len(window().get_visible_dialog()._rows) == 2
     dialog = window().get_visible_dialog()
     yield from pause(.5)
-    shot(window(), "phones")
+    yield from shot(window(), "phones")
     dialog._pair_address.set_text("192.0.2.9:4000")
     dialog._pair_code.set_text("123456")
     dialog._pair()
@@ -358,7 +363,7 @@ def main():
                     return GLib.SOURCE_CONTINUE
                 check(False, state["name"] or "pause")
                 if app.get_active_window() and SHOTS:
-                    shot(app.get_active_window(), "failure")
+                    save(app.get_active_window(), "failure")
                 app.quit()
                 return GLib.SOURCE_REMOVE
             if state["name"]:
