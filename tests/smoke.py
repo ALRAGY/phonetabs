@@ -138,10 +138,16 @@ def shot(window, name):
         while time.monotonic() < end:
             GLib.MainContext.default().iteration(False)
     width, height = window.get_width(), window.get_height()
-    snapshot = Gtk.Snapshot()
-    Gtk.WidgetPaintable.new(window).snapshot(snapshot, width, height)
+    # What has just been shown is not laid out yet, and then there is nothing to paint.
+    end = time.monotonic() + 5
+    node = None
+    while node is None and time.monotonic() < end:
+        GLib.MainContext.default().iteration(False)
+        snapshot = Gtk.Snapshot()
+        Gtk.WidgetPaintable.new(window).snapshot(snapshot, width, height)
+        node = snapshot.to_node()
     window.get_native().get_renderer().render_texture(
-        snapshot.to_node(), Graphene.Rect().init(0, 0, width, height)).save_to_png(os.path.join(SHOTS, name + ".png"))
+        node, Graphene.Rect().init(0, 0, width, height)).save_to_png(os.path.join(SHOTS, name + ".png"))
 
 
 def scenario(app):
@@ -240,8 +246,10 @@ def scenario(app):
     yield "a question before installing", lambda: isinstance(window().get_visible_dialog(), Adw.AlertDialog)
     check(not asked("install -r"), "nothing is installed before the answer")
     dialog = window().get_visible_dialog()
+    yield from pause(.5)  # nobody can answer before it is painted
     dialog.emit("response", "install")
     dialog.force_close()
+    yield "the question gone", lambda: window().get_visible_dialog() is None
     yield "an app installed", lambda: asked("good.apk")
 
     window().detach_selected()
@@ -307,6 +315,7 @@ def scenario(app):
     app.choose_phone("B")
     yield "the other phone", lambda: app.serial == "B" and app.device_name == "Second phone"
     dialog.force_close()
+    yield "the dialog closed", lambda: window().get_visible_dialog() is None
     for name in ("preferences", "shortcuts", "about"):
         app.activate_action(name, None)
         yield f"the dialog “{name}”", lambda: window().get_visible_dialog() is not None
