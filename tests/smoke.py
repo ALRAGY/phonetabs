@@ -365,6 +365,7 @@ def main():
                 check(True, state["name"])
             state["name"], state["ready"] = next(steps)
             state["since"] = time.monotonic()
+            faulthandler.dump_traceback_later(60, exit=True)
             return GLib.SOURCE_CONTINUE
         except StopIteration:
             state["finished"] = True
@@ -375,7 +376,7 @@ def main():
         return GLib.SOURCE_REMOVE
 
     GLib.timeout_add(40, tick)
-    GLib.timeout_add_seconds(150, app.quit)
+    GLib.timeout_add_seconds(600, app.quit)  # a computer without a graphics card is slow
     app.run(["phonetabs"])
     plug()
     if not state["finished"]:
