@@ -1,0 +1,29 @@
+# flatpak-builder --user --install --force-clean build packaging/io.github.alragy.PhoneTabs.yml
+id: io.github.alragy.PhoneTabs
+runtime: org.gnome.Platform
+runtime-version: '51'
+sdk: org.gnome.Sdk
+command: phonetabs
+finish-args:
+  - --socket=wayland
+  - --socket=fallback-x11
+  - --share=ipc
+  - --socket=pulseaudio
+  # The phone on the cable, and drawing.
+  - --device=all
+  # adb speaks to its own server, and to phones in the Wi-Fi network, through sockets.
+  - --share=network
+  # Pop-up notifications whose buttons answer or decline a call.
+  - --talk-name=org.freedesktop.Notifications
+  # The key that the phone was told to trust.
+  - --persist=.android
+  # "Save a picture of the app".
+  - --filesystem=xdg-pictures
+modules:
+  - name: phonetabs
+    buildsystem: simple
+    build-commands:
+      - make install PREFIX=/app
+    sources:
+      - type: dir
+        path: ..

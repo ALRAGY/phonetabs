@@ -1,0 +1,25 @@
+name: Something does not work
+description: Tell us what happened
+body:
+  - type: textarea
+    attributes:
+      label: What did you do, and what happened?
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Phone and Android version
+      placeholder: Galaxy S20, Android 13
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Computer
+      placeholder: Ubuntu 24.04, installed from the .deb
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Output of "phonetabs --debug"
+      description: Please remove names, numbers and messages of yours before sending it.
+      render: text

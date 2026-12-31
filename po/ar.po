@@ -1,0 +1,848 @@
+# Arabic translations for PhoneTabs package.
+# Copyright (C) 2026 The PhoneTabs contributors
+# This file is distributed under the same license as the PhoneTabs package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PhoneTabs\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: 2026-12-31 12:00+0000\n"
+"Last-Translator: The PhoneTabs contributors\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: phonetabs/adb.py
+msgid "The downloaded file is not the expected one, so it was not used"
+msgstr "الملف المنزَّل ليس الملف المتوقع، فلم يُستخدم"
+
+#: phonetabs/adb.py phonetabs/app.py
+msgid "adb is not installed"
+msgstr "أداة adb غير مثبتة"
+
+#: phonetabs/adb.py
+msgid "The phone did not answer in time"
+msgstr "لم يستجب الهاتف في الوقت المتوقع"
+
+#: phonetabs/adb.py
+msgid "The phone is not connected to a Wi-Fi network"
+msgstr "الهاتف غير متصل بشبكة واي فاي"
+
+#: phonetabs/app.py
+msgid ""
+"PhoneTabs: the apps of your Android phone, in tabs on your computer\n"
+"\n"
+"  phonetabs                   open the program\n"
+"  phonetabs --launch PACKAGE  open one app at once\n"
+"  phonetabs --rofi            choose an app from a Rofi menu\n"
+"  phonetabs --version         show the version\n"
+"  phonetabs --debug           tell in the terminal what happens, to find a "
+"problem\n"
+msgstr ""
+"تطبيقات أندرويد: تطبيقات هاتفك في تبويبات على الحاسوب\n"
+"\n"
+"  phonetabs                   فتح البرنامج\n"
+"  phonetabs --launch PACKAGE  فتح تطبيق مباشرة\n"
+"  phonetabs --rofi            اختيار تطبيق من قائمة Rofi\n"
+"  phonetabs --version         عرض الإصدار\n"
+"  phonetabs --debug           عرض تفاصيل التشغيل في الطرفية لتشخيص مشكلة\n"
+
+#: phonetabs/app.py
+msgid "The apps of the phone could not be read"
+msgstr "تعذرت قراءة تطبيقات الهاتف"
+
+#: phonetabs/app.py
+msgid "Try again"
+msgstr "إعادة المحاولة"
+
+#: phonetabs/app.py
+#, python-brace-format
+msgid "Install the GStreamer plugins that contain: {names}"
+msgstr "ثبّت إضافات GStreamer التي تحوي: {names}"
+
+#: phonetabs/app.py
+msgid "Some media components are missing"
+msgstr "مكوّنات العرض ناقصة"
+
+#: phonetabs/app.py
+msgid "This phone is too old"
+msgstr "إصدار هذا الهاتف قديم"
+
+#: phonetabs/app.py
+msgid "Apps in windows need Android 10 or newer."
+msgstr "فتح التطبيقات في نوافذ يحتاج أندرويد 10 أو أحدث."
+
+#: phonetabs/app.py
+msgid "Reading the apps of the phone…"
+msgstr "تُقرأ تطبيقات الهاتف…"
+
+#: phonetabs/app.py
+msgid "Allow the connection on your phone"
+msgstr "اسمح بالاتصال من هاتفك"
+
+#: phonetabs/app.py
+msgid "Unlock the phone, then tap “Allow” in the message about USB debugging."
+msgstr "افتح قفل الهاتف، ثم اضغط «سماح» في رسالة تصحيح أخطاء USB."
+
+#: phonetabs/app.py
+msgid "The computer may not use the phone"
+msgstr "لا يملك الحاسوب صلاحية استخدام الهاتف"
+
+#: phonetabs/app.py
+msgid ""
+"Install the USB rules for Android phones (the package android-udev-rules or "
+"android-sdk-platform-tools-common), then plug the cable in again."
+msgstr ""
+"ثبّت قواعد USB لهواتف أندرويد (حزمة android-udev-rules أو android-sdk-"
+"platform-tools-common)، ثم أعد توصيل الكابل."
+
+#: phonetabs/app.py
+msgid "The phone does not respond"
+msgstr "الهاتف لا يستجيب"
+
+#: phonetabs/app.py
+msgid "Unplug the cable and plug it in again."
+msgstr "افصل الكابل ثم أعد توصيله."
+
+#: phonetabs/app.py
+msgid "Connect your phone to the computer"
+msgstr "وصّل هاتفك بالحاسوب"
+
+#: phonetabs/app.py
+msgid ""
+"Use a USB cable, and turn on “USB debugging” in the developer options of the "
+"phone."
+msgstr "استخدم كابل USB، وفعّل «تصحيح أخطاء USB» من خيارات المطور في الهاتف."
+
+#: phonetabs/app.py
+msgid "Connect without a cable"
+msgstr "الاتصال بلا كابل"
+
+#: phonetabs/app.py
+msgid "Install the package android-tools or adb, then open PhoneTabs again."
+msgstr "ثبّت حزمة android-tools أو adb، ثم أعد فتح البرنامج."
+
+#: phonetabs/app.py
+msgid "One more part is needed"
+msgstr "بقي جزء واحد"
+
+#: phonetabs/app.py
+#, python-brace-format
+msgid ""
+"PhoneTabs talks to the phone through adb, a free tool from Google. It can be "
+"downloaded now (about 10 MB); by doing so you accept the <a href=\"{terms}"
+"\">terms of the Android SDK</a>. You can also install the package android-"
+"tools or adb yourself."
+msgstr ""
+"يتصل البرنامج بالهاتف عبر adb، وهي أداة مجانية من Google. يمكن تنزيلها الآن "
+"(نحو 10 ميغابايت)، وبتنزيلها تقبل <a href=\"{terms}\">شروط حزمة تطوير "
+"أندرويد</a>. ويمكنك أيضاً تثبيت حزمة android-tools أو adb بنفسك."
+
+#: phonetabs/app.py
+msgid "Download adb"
+msgstr "تنزيل adb"
+
+#: phonetabs/app.py
+msgid "Downloading adb…"
+msgstr "يُنزَّل adb…"
+
+#: phonetabs/app.py
+msgid "adb could not be downloaded"
+msgstr "تعذر تنزيل adb"
+
+#: phonetabs/app.py
+msgid "This app is not on the phone"
+msgstr "هذا التطبيق غير موجود على الهاتف"
+
+#: phonetabs/app.py
+msgid "Leave it empty to restore the original name."
+msgstr "اتركه فارغاً لاستعادة الاسم الأصلي."
+
+#: phonetabs/app.py
+msgid "Rename"
+msgstr "تغيير الاسم"
+
+#: phonetabs/app.py phonetabs/window.py
+msgid "Cancel"
+msgstr "إلغاء"
+
+#: phonetabs/app.py
+msgid "Save"
+msgstr "حفظ"
+
+#: phonetabs/app.py phonetabs/window.py
+msgid "Open"
+msgstr "فتح"
+
+#: phonetabs/app.py
+msgid "Incoming call"
+msgstr "مكالمة واردة"
+
+#: phonetabs/app.py phonetabs/window.py
+msgid "Unknown number"
+msgstr "رقم غير معروف"
+
+#: phonetabs/app.py phonetabs/window.py
+msgid "Answer"
+msgstr "رد"
+
+#: phonetabs/app.py phonetabs/window.py
+msgid "Decline"
+msgstr "رفض"
+
+#: phonetabs/app.py phonetabs/window.py
+msgid "Preferences"
+msgstr "التفضيلات"
+
+#: phonetabs/app.py
+msgid "Display"
+msgstr "العرض"
+
+#: phonetabs/app.py
+msgid "Applies to open apps at once"
+msgstr "يُطبَّق فوراً على التطبيقات المفتوحة"
+
+#: phonetabs/app.py
+msgid "Content size"
+msgstr "حجم المحتوى"
+
+#: phonetabs/app.py
+msgid "Large"
+msgstr "كبير"
+
+#: phonetabs/app.py
+msgid "Medium"
+msgstr "متوسط"
+
+#: phonetabs/app.py
+msgid "Small"
+msgstr "صغير"
+
+#: phonetabs/app.py
+msgid "Very large"
+msgstr "كبير جداً"
+
+#: phonetabs/app.py
+msgid "Applies to apps opened from now on"
+msgstr "تُطبَّق على ما يُفتح بعد التغيير"
+
+#: phonetabs/app.py
+msgid "Picture quality"
+msgstr "جودة الصورة"
+
+#: phonetabs/app.py
+msgid "Economical"
+msgstr "موفّرة"
+
+#: phonetabs/app.py
+msgid "High"
+msgstr "عالية"
+
+#: phonetabs/app.py
+msgid "Highest"
+msgstr "قصوى"
+
+#: phonetabs/app.py
+msgid "A tall screen instead of the whole window"
+msgstr "شاشة طولية بدل ملء النافذة"
+
+#: phonetabs/app.py
+msgid "Open apps in the shape of a phone"
+msgstr "فتح التطبيقات بشكل الهاتف"
+
+#: phonetabs/app.py
+msgid "App names in your language"
+msgstr "الأسماء العربية للتطبيقات"
+
+#: phonetabs/app.py
+msgid "When the app itself has them"
+msgstr "حين يوفرها التطبيق نفسه"
+
+#: phonetabs/app.py
+msgid "Applies when PhoneTabs is opened again"
+msgstr "تُطبَّق عند إعادة فتح البرنامج"
+
+#: phonetabs/app.py
+msgid "Language"
+msgstr "اللغة"
+
+#: phonetabs/app.py
+msgid "The language of the desktop"
+msgstr "لغة سطح المكتب"
+
+#: phonetabs/app.py
+msgid "Connection with the phone"
+msgstr "الربط مع الهاتف"
+
+#: phonetabs/app.py
+msgid "Shared clipboard"
+msgstr "حافظة مشتركة"
+
+#: phonetabs/app.py
+msgid "What you copy on the phone reaches the computer"
+msgstr "ما تنسخه في الهاتف يصل إلى الحاسوب"
+
+#: phonetabs/app.py
+msgid "Pop-up notifications"
+msgstr "إشعارات منبثقة"
+
+#: phonetabs/app.py
+msgid "While PhoneTabs is open. The phone panel always works."
+msgstr "على سطح المكتب ما دام البرنامج مفتوحاً، واللوحة تعمل دائماً"
+
+#: phonetabs/app.py
+msgid "Answer or decline here; you still talk through the phone or its headset"
+msgstr "الرد والرفض من الحاسوب، والحديث يبقى من الهاتف أو سماعته"
+
+#: phonetabs/app.py
+msgid "Call alerts"
+msgstr "تنبيه المكالمات"
+
+#: phonetabs/app.py phonetabs/desktop.py phonetabs/window.py
+msgid "PhoneTabs"
+msgstr "تطبيقات أندرويد"
+
+#: phonetabs/app.py
+msgid "Back to the list of apps"
+msgstr "العودة إلى قائمة التطبيقات"
+
+#: phonetabs/app.py
+msgid "Close the tab"
+msgstr "إغلاق التبويب"
+
+#: phonetabs/app.py phonetabs/window.py
+msgid "Full screen"
+msgstr "ملء الشاشة"
+
+#: phonetabs/app.py
+msgid "Next tab"
+msgstr "التبويب التالي"
+
+#: phonetabs/app.py phonetabs/panel.py
+msgid "Phone panel"
+msgstr "لوحة الهاتف"
+
+#: phonetabs/app.py phonetabs/window.py
+msgid "Save a picture of the app"
+msgstr "حفظ صورة للتطبيق"
+
+#: phonetabs/app.py
+msgid "Inside an app"
+msgstr "داخل التطبيق"
+
+#: phonetabs/app.py
+msgid "Back (or the right mouse button)"
+msgstr "رجوع (أو الزر الأيمن للفأرة)"
+
+#: phonetabs/app.py
+msgid "Copy"
+msgstr "نسخ"
+
+#: phonetabs/app.py
+msgid "Paste from the computer"
+msgstr "لصق من الحاسوب"
+
+#: phonetabs/app.py
+msgid "Select all"
+msgstr "تحديد الكل"
+
+#: phonetabs/app.py
+msgid "The PhoneTabs contributors"
+msgstr "المساهمون في PhoneTabs"
+
+#: phonetabs/app.py
+msgid "The apps of your Android phone, in tabs on your computer."
+msgstr "تطبيقات هاتفك في تبويبات على الحاسوب."
+
+#: phonetabs/app.py
+msgid ""
+"Open PhoneTabs once with the phone connected, so that it can read the list "
+"of apps."
+msgstr "افتح البرنامج مرة واحدة والهاتف متصل لتُقرأ قائمة التطبيقات."
+
+#: phonetabs/app.py
+msgid "rofi is not installed"
+msgstr "rofi غير مثبت"
+
+#: phonetabs/library.py
+msgid "All"
+msgstr "الكل"
+
+#: phonetabs/library.py
+msgid "Social"
+msgstr "تواصل"
+
+#: phonetabs/library.py
+msgid "Media"
+msgstr "وسائط"
+
+#: phonetabs/library.py
+msgid "Internet"
+msgstr "إنترنت"
+
+#: phonetabs/library.py
+msgid "AI and code"
+msgstr "ذكاء وبرمجة"
+
+#: phonetabs/library.py
+msgid "Games"
+msgstr "ألعاب"
+
+#: phonetabs/library.py
+msgid "Tools"
+msgstr "أدوات"
+
+#: phonetabs/library.py
+msgid "The phone returned no list of apps"
+msgstr "لم يُرجع الهاتف قائمة التطبيقات"
+
+#: phonetabs/panel.py
+msgid "now"
+msgstr "الآن"
+
+#: phonetabs/panel.py
+#, python-brace-format
+msgid "{minutes} min ago"
+msgstr "قبل {minutes} د"
+
+#: phonetabs/panel.py
+msgid "yesterday"
+msgstr "أمس"
+
+#: phonetabs/panel.py
+msgid "Remove from the phone"
+msgstr "حذف من الهاتف"
+
+#: phonetabs/panel.py
+msgid "Clear all"
+msgstr "حذف الكل"
+
+#: phonetabs/panel.py
+msgid "Remove these notifications from the phone"
+msgstr "حذف هذه الإشعارات من الهاتف"
+
+#: phonetabs/panel.py
+msgid "Notifications"
+msgstr "الإشعارات"
+
+#: phonetabs/panel.py
+msgid "Close the panel (F9)"
+msgstr "إغلاق اللوحة (F9)"
+
+#: phonetabs/panel.py
+#, python-brace-format
+msgid "Battery {level}%"
+msgstr "البطارية {level}٪"
+
+#: phonetabs/panel.py
+msgid "charging"
+msgstr "تُشحن"
+
+#: phonetabs/panel.py
+msgid "Silent"
+msgstr "صامتة"
+
+#: phonetabs/panel.py
+msgid "No notifications"
+msgstr "لا إشعارات"
+
+#: phonetabs/panel.py phonetabs/window.py
+msgid "The phone is not connected"
+msgstr "الهاتف غير متصل"
+
+#: phonetabs/panel.py
+msgid "Phone panel: quick settings and notifications (F9)"
+msgstr "لوحة الهاتف: الخيارات السريعة والإشعارات (F9)"
+
+#: phonetabs/phones.py phonetabs/window.py
+msgid "Phones"
+msgstr "الهواتف"
+
+#: phonetabs/phones.py
+msgid "Connected"
+msgstr "المتصلة"
+
+#: phonetabs/phones.py
+msgid "Without a cable"
+msgstr "بلا كابل"
+
+#: phonetabs/phones.py
+msgid ""
+"The phone and the computer must be in the same Wi-Fi network. Only do this "
+"in a network you trust."
+msgstr ""
+"يجب أن يكون الهاتف والحاسوب على شبكة واي فاي واحدة. لا تفعل هذا إلا في شبكة "
+"تثق بها."
+
+#: phonetabs/phones.py
+msgid "Continue without the cable"
+msgstr "المتابعة بلا كابل"
+
+#: phonetabs/phones.py
+msgid "For the phone that is on the cable now, until it is restarted"
+msgstr "للهاتف الموصول بالكابل الآن، إلى أن يُعاد تشغيله"
+
+#: phonetabs/phones.py
+msgid "Start"
+msgstr "ابدأ"
+
+#: phonetabs/phones.py
+msgid "Pair with a code"
+msgstr "الاقتران برمز"
+
+#: phonetabs/phones.py
+msgid ""
+"Android 11 or newer. On the phone: Developer options › Wireless debugging › "
+"Pair device with pairing code."
+msgstr ""
+"لأندرويد 11 أو أحدث. في الهاتف: خيارات المطور › تصحيح الأخطاء اللاسلكي › "
+"إقران الجهاز برمز الاقتران."
+
+#: phonetabs/phones.py
+msgid "Address and port in the pairing message"
+msgstr "العنوان والمنفذ في رسالة الاقتران"
+
+#: phonetabs/phones.py
+msgid "Pairing code"
+msgstr "رمز الاقتران"
+
+#: phonetabs/phones.py
+msgid "Pair"
+msgstr "اقتران"
+
+#: phonetabs/phones.py
+msgid "Connect to a paired phone"
+msgstr "الاتصال بهاتف مقترن"
+
+#: phonetabs/phones.py
+msgid "Address and port on the “Wireless debugging” screen"
+msgstr "العنوان والمنفذ في شاشة «تصحيح الأخطاء اللاسلكي»"
+
+#: phonetabs/phones.py
+msgid "Connect"
+msgstr "اتصال"
+
+#: phonetabs/phones.py
+msgid "No phone is connected"
+msgstr "لا يوجد هاتف متصل"
+
+#: phonetabs/phones.py
+msgid ""
+"Write the address with its port, such as 192.168.1.5:37123, and the code"
+msgstr "اكتب العنوان مع المنفذ، مثل 192.168.1.5:37123، ثم الرمز"
+
+#: phonetabs/phones.py
+msgid ""
+"Paired. Now connect with the other address, on the “Wireless debugging” "
+"screen."
+msgstr ""
+"تم الاقتران. اتصل الآن بالعنوان الآخر الظاهر في شاشة «تصحيح الأخطاء "
+"اللاسلكي»."
+
+#: phonetabs/phones.py
+msgid "Write an address such as 192.168.1.5:37123"
+msgstr "اكتب عنواناً مثل 192.168.1.5:37123"
+
+#: phonetabs/phones.py
+msgid "Connected. The cable is no longer needed."
+msgstr "تم الاتصال، ولم تعد هناك حاجة إلى الكابل."
+
+#: phonetabs/quick.py
+msgid "Wi-Fi"
+msgstr "واي فاي"
+
+#: phonetabs/quick.py
+msgid "Bluetooth"
+msgstr "بلوتوث"
+
+#: phonetabs/quick.py
+msgid "Mobile data"
+msgstr "بيانات الهاتف"
+
+#: phonetabs/quick.py
+msgid "Airplane mode"
+msgstr "وضع الطيران"
+
+#: phonetabs/quick.py
+msgid "Do not disturb"
+msgstr "عدم الإزعاج"
+
+#: phonetabs/quick.py
+msgid "Ringer"
+msgstr "الرنين"
+
+#: phonetabs/quick.py
+msgid "Location"
+msgstr "الموقع"
+
+#: phonetabs/quick.py
+msgid "Flashlight"
+msgstr "الكشاف"
+
+#: phonetabs/quick.py
+msgid "Auto-rotate"
+msgstr "تدوير تلقائي"
+
+#: phonetabs/quick.py
+msgid "Dark mode"
+msgstr "الوضع الداكن"
+
+#: phonetabs/quick.py
+msgid "Muted"
+msgstr "صامت"
+
+#: phonetabs/quick.py
+msgid "Sound"
+msgstr "رنين"
+
+#: phonetabs/quick.py
+msgid "Vibrate"
+msgstr "اهتزاز"
+
+#: phonetabs/quick.py
+msgid "off"
+msgstr "متوقف"
+
+#: phonetabs/quick.py
+msgid "on"
+msgstr "يعمل"
+
+#: phonetabs/quick.py
+msgid "Phone brightness"
+msgstr "سطوع الهاتف"
+
+#: phonetabs/quick.py
+msgid "Media volume"
+msgstr "صوت الوسائط"
+
+#: phonetabs/session.py
+msgid "The phone did not start the stream"
+msgstr "لم يبدأ البث على الهاتف"
+
+#: phonetabs/session.py
+msgid "The phone could not encode the picture"
+msgstr "تعذر على الهاتف ترميز الصورة"
+
+#: phonetabs/window.py
+msgid "Open in a window of its own"
+msgstr "فتح في نافذة مستقلة"
+
+#: phonetabs/window.py
+msgid "Pin to the top"
+msgstr "تثبيت في الأعلى"
+
+#: phonetabs/window.py
+msgid "Rename…"
+msgstr "تغيير الاسم…"
+
+#: phonetabs/window.py
+msgid "Unpin"
+msgstr "إزالة من المثبّتة"
+
+#: phonetabs/window.py
+msgid "Search the apps"
+msgstr "ابحث في التطبيقات"
+
+#: phonetabs/window.py
+msgid "Pinned"
+msgstr "المثبّتة"
+
+#: phonetabs/window.py
+msgid "All apps"
+msgstr "كل التطبيقات"
+
+#: phonetabs/window.py
+msgid "No results"
+msgstr "لا نتائج"
+
+#: phonetabs/window.py
+msgid "Try another name, or choose “All”"
+msgstr "جرّب اسماً آخر أو اختر «الكل»"
+
+#: phonetabs/window.py
+msgid "Open again"
+msgstr "فتح من جديد"
+
+#: phonetabs/window.py
+msgid "The app hides this screen"
+msgstr "التطبيق يُخفي هذه الشاشة"
+
+#: phonetabs/window.py
+msgid ""
+"It does not let other devices show it, to protect privacy. You can see it on "
+"the phone."
+msgstr "لا يسمح بعرضها على جهاز آخر حفاظاً على الخصوصية. يمكنك رؤيتها على الهاتف."
+
+#: phonetabs/window.py
+msgid "Back"
+msgstr "رجوع"
+
+#: phonetabs/window.py
+msgid "It has finished, or was opened on the screen of the phone itself."
+msgstr "انتهى عمله، أو فُتح على شاشة الهاتف نفسه."
+
+#: phonetabs/window.py
+msgid "The app is closed"
+msgstr "التطبيق مغلق"
+
+#: phonetabs/window.py
+msgid ""
+"The phone is locked, and this field takes only Latin letters until you "
+"unlock it"
+msgstr "الهاتف مقفل، وهذا الحقل لا يقبل إلا الحروف اللاتينية حتى تفتح القفل"
+
+#: phonetabs/window.py
+msgid "The connection with the app on the phone has ended."
+msgstr "انتهى الاتصال بالتطبيق على الهاتف."
+
+#: phonetabs/window.py
+msgid "The picture has stopped"
+msgstr "توقف العرض"
+
+#: phonetabs/window.py
+msgid "The app comes back by itself when the phone is connected."
+msgstr "سيعود التطبيق تلقائياً عند توصيل الهاتف."
+
+#: phonetabs/window.py
+msgid "The phone was disconnected"
+msgstr "انقطع الاتصال بالهاتف"
+
+#: phonetabs/window.py
+#, python-brace-format
+msgid "Call with {who}"
+msgstr "مكالمة جارية مع {who}"
+
+#: phonetabs/window.py
+#, python-brace-format
+msgid "Incoming call from {who}"
+msgstr "مكالمة واردة من {who}"
+
+#: phonetabs/window.py
+msgid "Hang up"
+msgstr "إنهاء"
+
+#: phonetabs/window.py
+msgid "Back (Esc)"
+msgstr "رجوع (Esc)"
+
+#: phonetabs/window.py
+msgid "First screen of the app"
+msgstr "الشاشة الأولى للتطبيق"
+
+#: phonetabs/window.py
+msgid "Restart the picture"
+msgstr "إعادة تشغيل العرض"
+
+#: phonetabs/window.py
+msgid "Phones and wireless connection"
+msgstr "الهواتف والاتصال اللاسلكي"
+
+#: phonetabs/window.py
+msgid "Reload the apps"
+msgstr "تحديث التطبيقات"
+
+#: phonetabs/window.py
+msgid "Send files or install an app…"
+msgstr "إرسال ملفات أو تثبيت تطبيق…"
+
+#: phonetabs/window.py
+msgid "Keyboard shortcuts"
+msgstr "اختصارات لوحة المفاتيح"
+
+#: phonetabs/window.py
+msgid "About PhoneTabs"
+msgstr "حول البرنامج"
+
+#: phonetabs/window.py
+msgid "Menu"
+msgstr "القائمة"
+
+#: phonetabs/window.py
+msgid "Shape of a phone"
+msgstr "عرض بشكل الهاتف"
+
+#: phonetabs/window.py
+msgid "Move to a window of its own"
+msgstr "نقل إلى نافذة مستقلة"
+
+#: phonetabs/window.py
+msgid "Apps"
+msgstr "التطبيقات"
+
+#: phonetabs/window.py
+msgid "Play on the computer"
+msgstr "الصوت من الحاسوب"
+
+#: phonetabs/window.py
+msgid "Volume of the phone"
+msgstr "مستوى صوت الهاتف"
+
+#: phonetabs/window.py
+msgid "Lower"
+msgstr "خفض"
+
+#: phonetabs/window.py
+msgid "Raise"
+msgstr "رفع"
+
+#: phonetabs/window.py
+msgid "Sound of the phone"
+msgstr "الصوت"
+
+#: phonetabs/window.py
+msgid "Press F11 to leave full screen"
+msgstr "اضغط F11 للخروج من ملء الشاشة"
+
+#: phonetabs/window.py
+msgid "Send to the phone"
+msgstr "إرسال إلى الهاتف"
+
+#: phonetabs/window.py
+msgid "These files cannot be read"
+msgstr "تعذرت قراءة هذه الملفات"
+
+#: phonetabs/window.py
+#, python-brace-format
+msgid "In the downloads of the phone: {name}"
+msgstr "في تنزيلات الهاتف: {name}"
+
+#: phonetabs/window.py
+#, python-brace-format
+msgid "Sending {name}…"
+msgstr "يُرسَل {name}…"
+
+#: phonetabs/window.py
+msgid "Install on the phone?"
+msgstr "تثبيت على الهاتف؟"
+
+#: phonetabs/window.py
+msgid "Only install apps from sources you trust."
+msgstr "لا تثبّت إلا تطبيقات من مصادر تثق بها."
+
+#: phonetabs/window.py
+msgid "Install"
+msgstr "تثبيت"
+
+#: phonetabs/window.py
+#, python-brace-format
+msgid "Installed: {name}"
+msgstr "تم تثبيت: {name}"
+
+#: phonetabs/window.py
+#, python-brace-format
+msgid "Installing {name}…"
+msgstr "يُثبَّت {name}…"
+
+#: phonetabs/window.py
+msgid "The picture could not be saved"
+msgstr "تعذر حفظ الصورة"
+
+#: phonetabs/window.py
+msgid "Saved in your pictures, and copied"
+msgstr "حُفظت في مجلد الصور، ونُسخت"
+
+#: phonetabs/window.py
+msgid "Show"
+msgstr "عرض"

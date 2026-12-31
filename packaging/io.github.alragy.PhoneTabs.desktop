@@ -1,0 +1,15 @@
+[Desktop Entry]
+Type=Application
+Name=PhoneTabs
+Name[ar]=تطبيقات أندرويد
+GenericName=Android apps
+Comment=The apps of your Android phone, in tabs on your computer
+Comment[ar]=تطبيقات هاتفك في تبويبات على الحاسوب
+Exec=phonetabs
+Icon=io.github.alragy.PhoneTabs
+Terminal=false
+Categories=Utility;GTK;GNOME;
+Keywords=android;phone;scrcpy;mirror;adb;notifications;
+Keywords[ar]=أندرويد;هاتف;جوال;تطبيقات;إشعارات;
+StartupNotify=true
+StartupWMClass=io.github.alragy.PhoneTabs

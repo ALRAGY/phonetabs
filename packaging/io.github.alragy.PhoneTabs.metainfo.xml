@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.alragy.PhoneTabs</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>Apache-2.0</project_license>
+  <name>PhoneTabs</name>
+  <name xml:lang="ar">تطبيقات أندرويد</name>
+  <summary>The apps of your Android phone, in tabs</summary>
+  <summary xml:lang="ar">تطبيقات هاتفك في تبويبات على الحاسوب</summary>
+  <developer id="io.github.alragy">
+    <name>The PhoneTabs contributors</name>
+  </developer>
+  <description>
+    <p>Open the apps of your Android phone on the computer, each in a tab or a window of its own, while the phone stays free for something else. Nothing is installed on the phone.</p>
+    <p xml:lang="ar">افتح تطبيقات هاتفك على الحاسوب، كل تطبيق في تبويب أو نافذة مستقلة، ويبقى الهاتف متاحاً لغير ذلك. لا يُثبَّت شيء على الهاتف.</p>
+    <ul>
+      <li>A list of all apps with their own icons, with search, categories and pinned apps</li>
+      <li xml:lang="ar">قائمة بكل التطبيقات بأيقوناتها، مع بحث وتصنيفات وتثبيت للمهم منها</li>
+      <li>Apps fill the window and follow its size; mouse, keyboard, clipboard and sound work</li>
+      <li xml:lang="ar">يملأ التطبيق النافذة ويتبع حجمها، وتعمل الفأرة ولوحة المفاتيح والحافظة والصوت</li>
+      <li>Notifications, calls and quick settings of the phone in a side panel</li>
+      <li xml:lang="ar">إشعارات الهاتف ومكالماته وخياراته السريعة في لوحة جانبية</li>
+      <li>With a USB cable, or through Wi-Fi</li>
+      <li xml:lang="ar">بكابل USB أو عبر واي فاي</li>
+    </ul>
+    <p>The phone needs Android 10 or newer, with USB debugging turned on in the developer options. Sound needs Android 11.</p>
+    <p xml:lang="ar">يحتاج الهاتف إلى أندرويد 10 أو أحدث، مع تفعيل «تصحيح أخطاء USB» من خيارات المطور. ويحتاج الصوت إلى أندرويد 11.</p>
+  </description>
+  <categories>
+    <category>Utility</category>
+    <category>GTK</category>
+    <category>GNOME</category>
+  </categories>
+  <launchable type="desktop-id">io.github.alragy.PhoneTabs.desktop</launchable>
+  <icon type="stock">io.github.alragy.PhoneTabs</icon>
+  <url type="homepage">https://github.com/ALRAGY/phonetabs</url>
+  <url type="bugtracker">https://github.com/ALRAGY/phonetabs/issues</url>
+  <url type="vcs-browser">https://github.com/ALRAGY/phonetabs</url>
+  <screenshots>
+    <screenshot type="default">
+      <caption>All apps of the phone</caption>
+      <image>https://raw.githubusercontent.com/ALRAGY/phonetabs/main/docs/library.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>An app in a tab</caption>
+      <image>https://raw.githubusercontent.com/ALRAGY/phonetabs/main/docs/app.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Quick settings and notifications</caption>
+      <image>https://raw.githubusercontent.com/ALRAGY/phonetabs/main/docs/panel.png</image>
+    </screenshot>
+  </screenshots>
+  <branding>
+    <color type="primary" scheme_preference="light">#bfe8cf</color>
+    <color type="primary" scheme_preference="dark">#1d4a33</color>
+  </branding>
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+    <control>touch</control>
+  </supports>
+  <requires>
+    <display_length compare="ge">380</display_length>
+  </requires>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="1.0.0" date="2026-12-31">
+      <description>
+        <p>First public release.</p>
+      </description>
+    </release>
+  </releases>
+</component>

@@ -1,0 +1,21 @@
+.screen { background: @sidebar_bg_color; }
+.screen:focus-visible { outline: none; }
+.library flowbox { background: none; }
+.app-tile { padding: 14px 6px 10px 6px; border-radius: 18px; transition: background 150ms; }
+.app-tile:hover { background: alpha(currentColor, .07); }
+.app-tile:active { background: alpha(currentColor, .13); }
+.app-tile image { -gtk-icon-shadow: 0 2px 5px alpha(black, .22); }
+.app-tile label { font-size: .92em; }
+.category { padding: 5px 15px; min-height: 22px; border-radius: 99px; font-weight: 600; }
+.category:checked { background: @accent_bg_color; color: @accent_fg_color; }
+.call-bar { padding: 9px 14px; background: @success_bg_color; color: @success_fg_color; }
+.session-cover { background: @window_bg_color; }
+.hidden-note { background: #2b2b30; color: white; border-radius: 18px; padding: 24px 28px; margin: 18px; }
+.hidden-note button { background: rgba(255, 255, 255, .16); color: white; }
+.call-bar button { background: white; color: #1b6e46; font-weight: 700; padding: 4px 18px; }
+.call-bar button.destructive-action { background: #c01c28; color: white; }
+.bell { padding-left: 8px; padding-right: 8px; }
+.badge { background: @accent_bg_color; color: @accent_fg_color; border-radius: 99px;
+  font-size: 10px; font-weight: 800; min-width: 10px; min-height: 16px; padding: 0 3px; }
+.quick-tile { padding: 10px 13px; border-radius: 14px; font-weight: 600; }
+.quick-tile.on { background: @accent_bg_color; color: @accent_fg_color; }

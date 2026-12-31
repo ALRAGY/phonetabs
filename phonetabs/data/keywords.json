@@ -1,0 +1,338 @@
+{
+ "com.adobe.reader": {
+  "words": "Acrobat PDF قارئ مستندات",
+  "category": "tools",
+  "name": "قارئ PDF"
+ },
+ "com.android.calculator2": {
+  "words": "الحاسبة Calculator آلة حاسبة حساب",
+  "category": "tools",
+  "name": "الحاسبة"
+ },
+ "com.android.calendar": {
+  "words": "التقويم Calendar تقويم موعد مواعيد",
+  "category": "tools",
+  "name": "التقويم"
+ },
+ "com.android.camera": {
+  "words": "الكاميرا Camera تصوير كاميرا",
+  "category": "tools",
+  "name": "الكاميرا"
+ },
+ "com.android.camera2": {
+  "words": "الكاميرا Camera تصوير كاميرا",
+  "category": "tools",
+  "name": "الكاميرا"
+ },
+ "com.android.chrome": {
+  "words": "Chrome جوجل كروم متصفح Google Chrome web internet",
+  "category": "browser"
+ },
+ "com.android.contacts": {
+  "words": "جهات الاتصال Contacts أرقام أسماء",
+  "category": "tools",
+  "name": "جهات الاتصال"
+ },
+ "com.android.deskclock": {
+  "words": "الساعة Clock منبه مؤقت ساعة",
+  "category": "tools",
+  "name": "الساعة"
+ },
+ "com.android.dialer": {
+  "words": "الهاتف Phone Dialer اتصال",
+  "category": "tools",
+  "name": "الهاتف"
+ },
+ "com.android.documentsui": {
+  "words": "الملفات Files Documents مستندات",
+  "category": "tools",
+  "name": "الملفات"
+ },
+ "com.android.gallery3d": {
+  "words": "معرض الصور Gallery Photos المعرض استوديو",
+  "category": "tools",
+  "name": "معرض الصور"
+ },
+ "com.android.mms": {
+  "words": "الرسائل Messages رسائل SMS",
+  "category": "chat",
+  "name": "الرسائل"
+ },
+ "com.android.settings": {
+  "words": "الإعدادات Settings ضبط إعدادات النظام هاتف خيارات",
+  "category": "tools",
+  "name": "الإعدادات"
+ },
+ "com.android.vending": {
+  "words": "متجر Play Google Play Store متجر التطبيقات بلاي قوقل",
+  "category": "tools",
+  "name": "متجر Play"
+ },
+ "com.anthropic.claude": {
+  "words": "Claude كلود ذكاء اصطناعي",
+  "category": "ai",
+  "name": "كلود"
+ },
+ "com.brave.browser": {
+  "words": "Brave بريف متصفح ويب",
+  "category": "browser",
+  "name": "بريف"
+ },
+ "com.canva.editor": {
+  "words": "Canva كانفا تصميم جرافيك Canva design photo editor",
+  "category": "media"
+ },
+ "com.discord": {
+  "words": "Discord ديسكورد شات مجتمعات ألعاب صوت Discord",
+  "category": "chat"
+ },
+ "com.dropbox.android": {
+  "words": "Dropbox دروبوكس ملفات سحابة",
+  "category": "tools",
+  "name": "دروبوكس"
+ },
+ "com.duolingo": {
+  "words": "Duolingo دولينجو لغات تعليم",
+  "category": "tools",
+  "name": "دولينجو"
+ },
+ "com.facebook.katana": {
+  "words": "Facebook فيسبوك فيس بوك تواصل Facebook",
+  "category": "chat"
+ },
+ "com.facebook.orca": {
+  "words": "Messenger ماسينجر مسنجر دردشة فيسبوك Messenger",
+  "category": "chat"
+ },
+ "com.github.android": {
+  "words": "GitHub جيت هاب برمجة كود",
+  "category": "ai",
+  "name": "جيت هاب"
+ },
+ "com.google.android.GoogleCamera": {
+  "words": "الكاميرا Camera تصوير كاميرا صور فيديو",
+  "category": "tools",
+  "name": "الكاميرا"
+ },
+ "com.google.android.apps.authenticator2": {
+  "words": "Google Authenticator أداة المصادقة رموز حماية 2FA",
+  "category": "tools"
+ },
+ "com.google.android.apps.bard": {
+  "words": "Gemini جيميني الذكاء الاصطناعي Google Bard AI",
+  "category": "ai"
+ },
+ "com.google.android.apps.docs": {
+  "words": "Google Drive درايف مستندات سحابية Cloud Google Docs",
+  "category": "tools"
+ },
+ "com.google.android.apps.docs.editors.sheets": {
+  "words": "جداول Google Sheets جداول بيانات إكسل Excel",
+  "category": "tools",
+  "name": "جداول Google"
+ },
+ "com.google.android.apps.maps": {
+  "words": "خرائط Google Maps خريطة ملاحة GPS قوقل ماب",
+  "category": "tools",
+  "name": "خرائط Google"
+ },
+ "com.google.android.apps.messaging": {
+  "words": "الرسائل Messages رسائل SMS نصوص محادثات",
+  "category": "chat",
+  "name": "الرسائل"
+ },
+ "com.google.android.apps.nbu.files": {
+  "words": "الملفات Files Google إدارة ملفات",
+  "category": "tools",
+  "name": "الملفات"
+ },
+ "com.google.android.apps.photos": {
+  "words": "الصور Photos Google Photos استوديو المعرض صور",
+  "category": "tools",
+  "name": "الصور"
+ },
+ "com.google.android.apps.recorder": {
+  "words": "مسجل الصوت Recorder تسجيل صوت صوتيات",
+  "category": "tools",
+  "name": "مسجل الصوت"
+ },
+ "com.google.android.apps.tachyon": {
+  "words": "Google Meet ميت اجتماعات فديو مكالمات Google",
+  "category": "chat"
+ },
+ "com.google.android.apps.translate": {
+  "words": "ترجمة Google Translate ترجمة مترجم لغات Google",
+  "category": "tools",
+  "name": "ترجمة Google"
+ },
+ "com.google.android.apps.walletnfcrel": {
+  "words": "Google Wallet محفظة جوجل دفع كروت Wallet",
+  "category": "tools"
+ },
+ "com.google.android.apps.weather": {
+  "words": "الطقس Weather طقس درجات الحرارة الجو",
+  "category": "tools",
+  "name": "الطقس"
+ },
+ "com.google.android.apps.youtube.music": {
+  "words": "YouTube Music يوتيوب موسيقى اغاني صوتيات",
+  "category": "media"
+ },
+ "com.google.android.calculator": {
+  "words": "الحاسبة Calculator آلة حاسبة حساب",
+  "category": "tools",
+  "name": "الحاسبة"
+ },
+ "com.google.android.calendar": {
+  "words": "التقويم Calendar تقويم موعد مواعيد يوم تاريخ",
+  "category": "tools",
+  "name": "التقويم"
+ },
+ "com.google.android.contacts": {
+  "words": "جهات الاتصال Contacts أرقام أسماء",
+  "category": "tools",
+  "name": "جهات الاتصال"
+ },
+ "com.google.android.deskclock": {
+  "words": "الساعة Clock منبه مؤقت ساعة إيقاف",
+  "category": "tools",
+  "name": "الساعة"
+ },
+ "com.google.android.dialer": {
+  "words": "الهاتف Phone Dialer اتصال مكالمات",
+  "category": "tools",
+  "name": "الهاتف"
+ },
+ "com.google.android.files": {
+  "words": "الملفات Files Google إدارة ملفات",
+  "category": "tools",
+  "name": "الملفات"
+ },
+ "com.google.android.gm": {
+  "words": "Gmail جيميل بريد إلكتروني Mail Google",
+  "category": "chat"
+ },
+ "com.google.android.googlequicksearchbox": {
+  "words": "Google بحث جوجل Google Search Assistant",
+  "category": "browser"
+ },
+ "com.google.android.keep": {
+  "words": "Google Keep ملاحظات نوت Keep Notes",
+  "category": "tools"
+ },
+ "com.google.android.youtube": {
+  "words": "YouTube يوتيوب فديو مقاطع Video YouTube",
+  "category": "media"
+ },
+ "com.instagram.android": {
+  "words": "Instagram انستغرام إنستغرام صور انستا Instagram",
+  "category": "chat"
+ },
+ "com.linkedin.android": {
+  "words": "LinkedIn لينكد ان عمل وظائف",
+  "category": "chat",
+  "name": "لينكد إن"
+ },
+ "com.microsoft.emmx": {
+  "words": "Edge ايدج متصفح ويب",
+  "category": "browser",
+  "name": "إيدج"
+ },
+ "com.microsoft.office.outlook": {
+  "words": "Outlook اوتلوك بريد ايميل",
+  "category": "tools",
+  "name": "أوتلوك"
+ },
+ "com.microsoft.teams": {
+  "words": "Teams تيمز اجتماع عمل",
+  "category": "chat",
+  "name": "تيمز"
+ },
+ "com.netflix.mediaclient": {
+  "words": "Netflix نتفلكس افلام مسلسلات",
+  "category": "media",
+  "name": "نتفلكس"
+ },
+ "com.openai.chatgpt": {
+  "words": "ChatGPT شات جي بي تي ذكاء اصطناعي OpenAI AI ChatGPT",
+  "category": "ai"
+ },
+ "com.opera.browser": {
+  "words": "Opera اوبرا متصفح ويب",
+  "category": "browser",
+  "name": "أوبرا"
+ },
+ "com.pinterest": {
+  "words": "Pinterest بنترست صور",
+  "category": "chat",
+  "name": "بنترست"
+ },
+ "com.reddit.frontpage": {
+  "words": "Reddit ريديت منتدى",
+  "category": "chat",
+  "name": "ريديت"
+ },
+ "com.sec.android.app.sbrowser": {
+  "words": "Samsung Internet متصفح سامسونج ويب",
+  "category": "browser",
+  "name": "متصفح سامسونج"
+ },
+ "com.snapchat.android": {
+  "words": "Snapchat سناب شات فلاتر تصوير Snapchat",
+  "category": "chat"
+ },
+ "com.spotify.music": {
+  "words": "Spotify سبوتيفاي موسيقى اغاني",
+  "category": "media",
+  "name": "سبوتيفاي"
+ },
+ "com.termux": {
+  "words": "Termux تيرموكس طرفية سطر أوامر لينكس Terminal Linux Termux",
+  "category": "ai"
+ },
+ "com.twitter.android": {
+  "words": "X (Twitter) تويتر تويت منصة إكس تغريدات Twitter X",
+  "category": "chat"
+ },
+ "com.whatsapp": {
+  "words": "WhatsApp واتساب دردشة رسائل واتس WhatsApp chat",
+  "category": "chat"
+ },
+ "com.whatsapp.w4b": {
+  "words": "WhatsApp Business واتساب للأعمال تجاري بيزنس WhatsApp Business",
+  "category": "chat"
+ },
+ "com.zhiliaoapp.musically": {
+  "words": "TikTok تيك توك فديوهات قصيرة TikTok",
+  "category": "media"
+ },
+ "org.fdroid.fdroid": {
+  "words": "F-Droid متجر تطبيقات حرة",
+  "category": "tools",
+  "name": "متجر F-Droid"
+ },
+ "org.mozilla.firefox": {
+  "words": "Firefox فايرفوكس متصفح ويب",
+  "category": "browser",
+  "name": "فايرفوكس"
+ },
+ "org.telegram.messenger": {
+  "words": "Telegram تيليجرام تليجرام دردشة قنوات Telegram",
+  "category": "chat"
+ },
+ "org.thoughtcrime.securesms": {
+  "words": "Signal سيجنال رسائل دردشة",
+  "category": "chat",
+  "name": "سيجنال"
+ },
+ "org.videolan.vlc": {
+  "words": "VLC مشغل فيديو صوت",
+  "category": "media",
+  "name": "مشغل VLC"
+ },
+ "us.zoom.videomeetings": {
+  "words": "Zoom زوم اجتماع",
+  "category": "chat",
+  "name": "زوم"
+ }
+}
